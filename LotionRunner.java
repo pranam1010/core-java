@@ -1,27 +1,42 @@
 class LotionRunner {
-
     public static void main(String[] args) {
 
-        Lotion l1 = new Lotion("Nivea","Body","Fresh","White",250,200,"Dry",false,true,"Nivea","Germany","Bottle",0.5,"2026","VitaminE",false,"SkinCare","Cream","StoreA",1);
-        Lotion l2 = new Lotion("Vaseline","Moisture","Mild","White",220,180,"Dry",false,true,"Unilever","UK","Bottle",0.45,"2026","PetroleumJelly",false,"SkinCare","Cream","StoreB",1);
-        Lotion l3 = new Lotion("Himalaya","Herbal","Natural","Green",200,150,"AllSkin",true,true,"Himalaya","India","Bottle",0.4,"2026","AloeVera",false,"SkinCare","Cream","StoreC",1);
-        Lotion l4 = new Lotion("Ponds","Soft","Floral","White",270,200,"Normal",false,true,"Unilever","India","Bottle",0.5,"2026","Glycerin",false,"SkinCare","Cream","StoreD",1);
-        Lotion l5 = new Lotion("Dove","DeepCare","Floral","White",300,220,"Dry",false,true,"Unilever","USA","Bottle",0.55,"2026","SheaButter",false,"SkinCare","Cream","StoreE",1);
-        Lotion l6 = new Lotion("Wow","Herbal","Natural","Green",350,250,"AllSkin",true,true,"WowSkin","India","Bottle",0.6,"2026","CoconutOil",false,"SkinCare","Cream","StoreF",1);
-        Lotion l7 = new Lotion("MamaEarth","Aloe","Natural","Green",320,250,"AllSkin",true,true,"MamaEarth","India","Bottle",0.6,"2026","AloeVera",true,"SkinCare","Cream","StoreG",1);
-        Lotion l8 = new Lotion("Lotus","Sun","Fresh","White",380,200,"Normal",false,true,"Lotus","India","Bottle",0.55,"2026","SPF",true,"SkinCare","Cream","StoreH",1);
-        Lotion l9 = new Lotion("Garnier","Moisture","Fruity","Yellow",290,200,"Normal",false,true,"Garnier","France","Bottle",0.55,"2026","FruitExtract",false,"SkinCare","Cream","StoreI",1);
-        Lotion l10 = new Lotion("Biotique","Herbal","Natural","Green",310,210,"AllSkin",true,true,"Biotique","India","Bottle",0.6,"2026","Herbs",false,"SkinCare","Cream","StoreJ",1);
+        System.out.println("\n");
 
-        l1.display();
-        l2.display();
-        l3.display();
-        l4.display();
-        l5.display();
-        l6.display();
-        l7.display();
-        l8.display();
-        l9.display();
-        l10.display();
+        Lotion l1 = new Lotion("Aveeno");
+        System.out.println("1. The moisturizing lotion brand is " + l1.brand + ".");
+
+        Lotion l2 = new Lotion(false);
+        System.out.println("2. Is this particular lotion formula scented? " + l2.isScented + ".");
+
+        Lotion l3 = new Lotion(250);
+        System.out.println("3. The pump bottle contains exactly " + l3.volumeMl + " ml of lotion.");
+
+        Lotion l4 = new Lotion(18.50);
+        System.out.println("4. The retail price for this skincare product is $" + l4.price + ".");
+
+        Lotion l5 = new Lotion(30.0f);
+        System.out.println("5. The lotion provides sun protection with an SPF rating of " + l5.spfRating + ".");
+
+        Lotion l6 = new Lotion(885522114477L);
+        System.out.println("6. The unique inventory tracking barcode is " + l6.barcode + ".");
+
+        Lotion l7 = new Lotion((short)365);
+        System.out.println("7. Once opened, the product has a safe shelf life of " + l7.shelfLifeDays + " days.");
+
+        Lotion l8 = new Lotion((byte)5);
+        System.out.println("8. The clinical moisture retention level is graded at " + l8.moistureLevel + " on the standard scale.");
+
+        Lotion l9 = new Lotion('D');
+        System.out.println("9. This dermatologically tested formula is ideal for '" + l9.skinType + "' (Dry) skin types.");
+
+        Lotion l10 = new Lotion("CeraVe", "Hyaluronic Acid");
+        System.out.println("10. The " + l10.brand + " daily moisturizer is enriched with " + l10.mainIngredient + ".");
+
+        Lotion l11 = new Lotion(500, 3200);
+        System.out.println("11. We currently hold " + l11.stockQuantity + " units of the " + l11.volumeMl + "ml family-size bottles in the warehouse.");
+
+        Lotion l12 = new Lotion(true, true);
+        System.out.println("12. Contains artificial fragrance: " + l12.isScented + ". Is the product certified cruelty-free and vegan? " + l12.isVegan + ".");
     }
 }

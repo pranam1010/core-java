@@ -1,27 +1,42 @@
 class ShampooRunner {
-
     public static void main(String[] args) {
 
-        Shampoo s1 = new Shampoo("Head&Shoulders","AntiDandruff","White","Lemon",350,180,"AllHair",false,false,"P&G","USA","Bottle",0.5,"2026","Zinc",true,"HairWash","Liquid","StoreA",1);
-        Shampoo s2 = new Shampoo("ClinicPlus","Strong","White","Mild",200,175,"Normal",false,false,"HUL","India","Bottle",0.45,"2026","MilkProtein",false,"HairWash","Liquid","StoreB",1);
-        Shampoo s3 = new Shampoo("Dove","Smooth","White","Floral",380,200,"DryHair",false,true,"Unilever","UK","Bottle",0.55,"2026","Keratin",false,"HairWash","Liquid","StoreC",1);
-        Shampoo s4 = new Shampoo("Pantene","Repair","White","Fresh",400,180,"Damaged",false,true,"P&G","USA","Bottle",0.5,"2026","ProVitamin",false,"HairWash","Liquid","StoreD",1);
-        Shampoo s5 = new Shampoo("Tresemme","Keratin","White","Luxury",450,220,"AllHair",false,true,"Unilever","USA","Bottle",0.6,"2026","Keratin",false,"HairWash","Liquid","StoreE",1);
-        Shampoo s6 = new Shampoo("Sunsilk","Black","Black","Sweet",250,180,"Normal",false,false,"Unilever","India","Bottle",0.5,"2026","Amla",false,"HairWash","Liquid","StoreF",1);
-        Shampoo s7 = new Shampoo("Wow","Onion","Brown","Natural",500,250,"HairFall",true,true,"WowSkin","India","Bottle",0.7,"2026","OnionOil",true,"HairWash","Liquid","StoreG",1);
-        Shampoo s8 = new Shampoo("Loreal","TotalRepair","White","Perfume",420,200,"Damaged",false,true,"Loreal","France","Bottle",0.55,"2026","Protein",false,"HairWash","Liquid","StoreH",1);
-        Shampoo s9 = new Shampoo("MamaEarth","Herbal","Green","Natural",480,250,"AllHair",true,true,"MamaEarth","India","Bottle",0.65,"2026","AloeVera",true,"HairWash","Liquid","StoreI",1);
-        Shampoo s10 = new Shampoo("Garnier","Fructis","Green","Fruity",360,200,"Normal",false,true,"Garnier","France","Bottle",0.55,"2026","FruitExtract",false,"HairWash","Liquid","StoreJ",1);
+        System.out.println("\n");
 
-        s1.display();
-        s2.display();
-        s3.display();
-        s4.display();
-        s5.display();
-        s6.display();
-        s7.display();
-        s8.display();
-        s9.display();
-        s10.display();
+        Shampoo s1 = new Shampoo("Head & Shoulders");
+        System.out.println("1. The shampoo brand is " + s1.brand + ".");
+
+        Shampoo s2 = new Shampoo(true);
+        System.out.println("2. Is this formula completely sulfate-free? " + s2.isSulfateFree + ".");
+
+        Shampoo s3 = new Shampoo(500);
+        System.out.println("3. The bottle contains " + s3.volumeMl + " milliliters of shampoo.");
+
+        Shampoo s4 = new Shampoo(12.99);
+        System.out.println("4. The retail price for this shampoo is $" + s4.price + ".");
+
+        Shampoo s5 = new Shampoo(5.5f);
+        System.out.println("5. The shampoo has a perfectly balanced pH level of " + s5.phLevel + ".");
+
+        Shampoo s6 = new Shampoo(890123456789L);
+        System.out.println("6. The unique product barcode is " + s6.barcode + ".");
+
+        Shampoo s7 = new Shampoo((short)24);
+        System.out.println("7. This product has a guaranteed shelf life of " + s7.shelfLifeMonths + " months.");
+
+        Shampoo s8 = new Shampoo((byte)5);
+        System.out.println("8. Customers have given this shampoo a top rating of " + s8.rating + " stars.");
+
+        Shampoo s9 = new Shampoo('C');
+        System.out.println("9. This specific formula is optimized for '" + s9.hairType + "' (curly) hair types.");
+
+        Shampoo s10 = new Shampoo("Herbal Essences", "Rosemary & Herbs");
+        System.out.println("10. The " + s10.brand + " shampoo features a refreshing " + s10.scent + " scent.");
+
+        Shampoo s11 = new Shampoo(400, 1500000);
+        System.out.println("11. This " + s11.volumeMl + "ml bottle has successfully sold " + s11.bottlesSold + " units worldwide.");
+
+        Shampoo s12 = new Shampoo(true, true);
+        System.out.println("12. Sulfate-free: " + s12.isSulfateFree + ". Is the product certified vegan? " + s12.isVegan + ".");
     }
 }

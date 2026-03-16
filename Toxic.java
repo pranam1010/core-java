@@ -1,75 +1,67 @@
 class Toxic {
+    String title;
+    String director;
+    int releaseYear;
+    int durationMinutes;
+    double boxOfficeGross;
+    double budget;
+    boolean isBlockbuster;
+    boolean hasSequel;
+    float imdbRating;
+    long ticketSales;
+    short screenCount;
+    char ageRating;
 
-    String name;
-    String chemicalType;
-    String color;
-    String smell;
-    String state;
-    double quantity;
-    double toxicityLevel;
-    String hazardClass;
-    String storageCondition;
-    boolean flammable;
-    boolean corrosive;
-    String manufacturer;
-    String country;
-    String usage;
-    String safetyLevel;
-    String containerType;
-    double weight;
-    String warningLabel;
-    boolean requiresLicense;
-    String supplier;
-
-    Toxic(String name,String chemicalType,String color,String smell,String state,
-          double quantity,double toxicityLevel,String hazardClass,String storageCondition,
-          boolean flammable,boolean corrosive,String manufacturer,String country,
-          String usage,String safetyLevel,String containerType,double weight,
-          String warningLabel,boolean requiresLicense,String supplier){
-
-        this.name = name;
-        this.chemicalType = chemicalType;
-        this.color = color;
-        this.smell = smell;
-        this.state = state;
-        this.quantity = quantity;
-        this.toxicityLevel = toxicityLevel;
-        this.hazardClass = hazardClass;
-        this.storageCondition = storageCondition;
-        this.flammable = flammable;
-        this.corrosive = corrosive;
-        this.manufacturer = manufacturer;
-        this.country = country;
-        this.usage = usage;
-        this.safetyLevel = safetyLevel;
-        this.containerType = containerType;
-        this.weight = weight;
-        this.warningLabel = warningLabel;
-        this.requiresLicense = requiresLicense;
-        this.supplier = supplier;
+    public Toxic(String title) {
+        this.title = title;
     }
 
-    void display(){
+    public Toxic(int releaseYear) {
+        this.releaseYear = releaseYear;
+    }
 
-        System.out.println(name);
-        System.out.println(chemicalType);
-        System.out.println(color);
-        System.out.println(smell);
-        System.out.println(state);
-        System.out.println(quantity);
-        System.out.println(toxicityLevel);
-        System.out.println(hazardClass);
-        System.out.println(storageCondition);
-        System.out.println(flammable);
-        System.out.println(corrosive);
-        System.out.println(manufacturer);
-        System.out.println(country);
-        System.out.println(usage);
-        System.out.println(safetyLevel);
-        System.out.println(containerType);
-        System.out.println(weight);
-        System.out.println(warningLabel);
-        System.out.println(requiresLicense);
-        System.out.println(supplier);
+    public Toxic(double boxOfficeGross) {
+        this.boxOfficeGross = boxOfficeGross;
+    }
+
+    public Toxic(boolean isBlockbuster) {
+        this.isBlockbuster = isBlockbuster;
+    }
+
+    public Toxic(float imdbRating) {
+        this.imdbRating = imdbRating;
+    }
+
+    public Toxic(long ticketSales) {
+        this.ticketSales = ticketSales;
+    }
+
+    public Toxic(short screenCount) {
+        this.screenCount = screenCount;
+    }
+
+    public Toxic(char ageRating) {
+        this.ageRating = ageRating;
+    }
+
+    public Toxic(String title, String director) {
+        this.title = title;
+        this.director = director;
+    }
+
+    public Toxic(int releaseYear, int durationMinutes) {
+        this.releaseYear = releaseYear;
+        this.durationMinutes = durationMinutes;
+    }
+
+    public Toxic(double boxOfficeGross, double budget) {
+        this.boxOfficeGross = boxOfficeGross;
+        this.budget = budget;
+    }
+
+    public Toxic(boolean isBlockbuster, boolean hasSequel) {
+        this.isBlockbuster = isBlockbuster;
+        this.hasSequel = hasSequel;
     }
 }
+

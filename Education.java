@@ -1,77 +1,66 @@
 class Education {
-
     String institutionName;
-    String courseName;
-    String degreeType;
-    String department;
-    String university;
-    String city;
-    String country;
-    int durationYears;
-    int totalStudents;
-    int totalFaculty;
-    boolean scholarshipAvailable;
-    boolean hostelAvailable;
-    String mediumOfInstruction;
-    double fees;
-    String accreditation;
-    String ranking;
-    String startYear;
-    String examType;
-    String educationMode;
-    String remarks;
+    boolean isPublic;
+    int studentCount;
+    double annualTuition;
+    float graduationRate;
+    long endowmentFund;
+    short foundingYear;
+    byte ranking;
+    char accreditationGrade;
+    String stateLocation;
+    int staffCount;
+    boolean offersOnline;
 
-    Education(String institutionName,String courseName,String degreeType,String department,
-              String university,String city,String country,int durationYears,
-              int totalStudents,int totalFaculty,boolean scholarshipAvailable,
-              boolean hostelAvailable,String mediumOfInstruction,double fees,
-              String accreditation,String ranking,String startYear,
-              String examType,String educationMode,String remarks){
-
+    public Education(String institutionName) {
         this.institutionName = institutionName;
-        this.courseName = courseName;
-        this.degreeType = degreeType;
-        this.department = department;
-        this.university = university;
-        this.city = city;
-        this.country = country;
-        this.durationYears = durationYears;
-        this.totalStudents = totalStudents;
-        this.totalFaculty = totalFaculty;
-        this.scholarshipAvailable = scholarshipAvailable;
-        this.hostelAvailable = hostelAvailable;
-        this.mediumOfInstruction = mediumOfInstruction;
-        this.fees = fees;
-        this.accreditation = accreditation;
-        this.ranking = ranking;
-        this.startYear = startYear;
-        this.examType = examType;
-        this.educationMode = educationMode;
-        this.remarks = remarks;
     }
 
-    void display(){
+    public Education(boolean isPublic) {
+        this.isPublic = isPublic;
+    }
 
-		System.out.println("--------------");
-        System.out.println(institutionName);
-        System.out.println(courseName);
-        System.out.println(degreeType);
-        System.out.println(department);
-        System.out.println(university);
-        System.out.println(city);
-        System.out.println(country);
-        System.out.println(durationYears);
-        System.out.println(totalStudents);
-        System.out.println(totalFaculty);
-        System.out.println(scholarshipAvailable);
-        System.out.println(hostelAvailable);
-        System.out.println(mediumOfInstruction);
-        System.out.println(fees);
-        System.out.println(accreditation);
-        System.out.println(ranking);
-        System.out.println(startYear);
-        System.out.println(examType);
-        System.out.println(educationMode);
-        System.out.println(remarks);
+    public Education(int studentCount) {
+        this.studentCount = studentCount;
+    }
+
+    public Education(double annualTuition) {
+        this.annualTuition = annualTuition;
+    }
+
+    public Education(float graduationRate) {
+        this.graduationRate = graduationRate;
+    }
+
+    public Education(long endowmentFund) {
+        this.endowmentFund = endowmentFund;
+    }
+
+    public Education(short foundingYear) {
+        this.foundingYear = foundingYear;
+    }
+
+    public Education(byte ranking) {
+        this.ranking = ranking;
+    }
+
+    public Education(char accreditationGrade) {
+        this.accreditationGrade = accreditationGrade;
+    }
+
+    public Education(String institutionName, String stateLocation) {
+        this.institutionName = institutionName;
+        this.stateLocation = stateLocation;
+    }
+
+    public Education(int studentCount, int staffCount) {
+        this.studentCount = studentCount;
+        this.staffCount = staffCount;
+    }
+
+    public Education(boolean isPublic, boolean offersOnline) {
+        this.isPublic = isPublic;
+        this.offersOnline = offersOnline;
     }
 }
+

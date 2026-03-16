@@ -1,74 +1,66 @@
 class Trophy {
-
-    String name;
-    String material;
-    String color;
-    double height;
-    double weight;
-    double price;
     String eventName;
-    String category;
-    String shape;
-    String manufacturer;
-    String country;
-    int year;
-    boolean engraved;
-    String engravingText;
-    String baseMaterial;
-    String finish;
-    String supplier;
-    String awardType;
-    String packaging;
-    int quantity;
+    boolean isGoldPlated;
+    int winningYear;
+    double weightKg;
+    float heightCm;
+    long prizeMoney;
+    short teamSize;
+    byte rankPosition;
+    char grade;
+    String recipient;
+    int engravingCost;
+    boolean hasBase;
 
-    Trophy(String name,String material,String color,double height,double weight,double price,
-           String eventName,String category,String shape,String manufacturer,String country,
-           int year,boolean engraved,String engravingText,String baseMaterial,String finish,
-           String supplier,String awardType,String packaging,int quantity){
-
-        this.name = name;
-        this.material = material;
-        this.color = color;
-        this.height = height;
-        this.weight = weight;
-        this.price = price;
+    public Trophy(String eventName) {
         this.eventName = eventName;
-        this.category = category;
-        this.shape = shape;
-        this.manufacturer = manufacturer;
-        this.country = country;
-        this.year = year;
-        this.engraved = engraved;
-        this.engravingText = engravingText;
-        this.baseMaterial = baseMaterial;
-        this.finish = finish;
-        this.supplier = supplier;
-        this.awardType = awardType;
-        this.packaging = packaging;
-        this.quantity = quantity;
     }
 
-    void display(){
+    public Trophy(boolean isGoldPlated) {
+        this.isGoldPlated = isGoldPlated;
+    }
 
-        System.out.println(name);
-        System.out.println(material);
-        System.out.println(color);
-        System.out.println(height);
-        System.out.println(weight);
-        System.out.println(price);
-        System.out.println(eventName);
-        System.out.println(category);
-        System.out.println(shape);
-        System.out.println(manufacturer);
-        System.out.println(country);
-        System.out.println(year);
-        System.out.println(engraved);
-        System.out.println(engravingText);
-        System.out.println(baseMaterial);
-        System.out.println(finish);
-        System.out.println(supplier);
-        System.out.println(awardType);
-        System.out.println(packaging);
-        System.out.println(quantity);
+    public Trophy(int winningYear) {
+        this.winningYear = winningYear;
+    }
+
+    public Trophy(double weightKg) {
+        this.weightKg = weightKg;
+    }
+
+    public Trophy(float heightCm) {
+        this.heightCm = heightCm;
+    }
+
+    public Trophy(long prizeMoney) {
+        this.prizeMoney = prizeMoney;
+    }
+
+    public Trophy(short teamSize) {
+        this.teamSize = teamSize;
+    }
+
+    public Trophy(byte rankPosition) {
+        this.rankPosition = rankPosition;
+    }
+
+    public Trophy(char grade) {
+        this.grade = grade;
+    }
+
+    public Trophy(String eventName, String recipient) {
+        this.eventName = eventName;
+        this.recipient = recipient;
+    }
+
+    public Trophy(int winningYear, int engravingCost) {
+        this.winningYear = winningYear;
+        this.engravingCost = engravingCost;
+    }
+
+    public Trophy(boolean isGoldPlated, boolean hasBase) {
+        this.isGoldPlated = isGoldPlated;
+        this.hasBase = hasBase;
     }
 }
+

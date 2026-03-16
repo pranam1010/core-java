@@ -1,76 +1,66 @@
 class Organizer {
-
     String brand;
-    String type;
-    String material;
-    String color;
+    boolean isPortable;
+    int compartmentsCount;
     double price;
-    int compartments;
-    String usage;
-    double weight;
-    String manufacturer;
-    String country;
-    String size;
-    boolean portable;
-    boolean waterproof;
-    String design;
-    String packaging;
-    String supplier;
-    int warranty;
-    String finish;
-    String storageCapacity;
-    int quantity;
+    float weightKg;
+    long barcode;
+    short warrantyDays;
+    byte tierLevel;
+    char sizeCategory;
+    String material;
+    int capacityLiters;
+    boolean isWaterproof;
 
-    Organizer(String brand,String type,String material,String color,double price,
-              int compartments,String usage,double weight,String manufacturer,
-              String country,String size,boolean portable,boolean waterproof,
-              String design,String packaging,String supplier,int warranty,
-              String finish,String storageCapacity,int quantity){
-
+    public Organizer(String brand) {
         this.brand = brand;
-        this.type = type;
-        this.material = material;
-        this.color = color;
-        this.price = price;
-        this.compartments = compartments;
-        this.usage = usage;
-        this.weight = weight;
-        this.manufacturer = manufacturer;
-        this.country = country;
-        this.size = size;
-        this.portable = portable;
-        this.waterproof = waterproof;
-        this.design = design;
-        this.packaging = packaging;
-        this.supplier = supplier;
-        this.warranty = warranty;
-        this.finish = finish;
-        this.storageCapacity = storageCapacity;
-        this.quantity = quantity;
     }
 
-    void display(){
+    public Organizer(boolean isPortable) {
+        this.isPortable = isPortable;
+    }
 
-		System.out.println("--------------");
-        System.out.println(brand);
-        System.out.println(type);
-        System.out.println(material);
-        System.out.println(color);
-        System.out.println(price);
-        System.out.println(compartments);
-        System.out.println(usage);
-        System.out.println(weight);
-        System.out.println(manufacturer);
-        System.out.println(country);
-        System.out.println(size);
-        System.out.println(portable);
-        System.out.println(waterproof);
-        System.out.println(design);
-        System.out.println(packaging);
-        System.out.println(supplier);
-        System.out.println(warranty);
-        System.out.println(finish);
-        System.out.println(storageCapacity);
-        System.out.println(quantity);
+    public Organizer(int compartmentsCount) {
+        this.compartmentsCount = compartmentsCount;
+    }
+
+    public Organizer(double price) {
+        this.price = price;
+    }
+
+    public Organizer(float weightKg) {
+        this.weightKg = weightKg;
+    }
+
+    public Organizer(long barcode) {
+        this.barcode = barcode;
+    }
+
+    public Organizer(short warrantyDays) {
+        this.warrantyDays = warrantyDays;
+    }
+
+    public Organizer(byte tierLevel) {
+        this.tierLevel = tierLevel;
+    }
+
+    public Organizer(char sizeCategory) {
+        this.sizeCategory = sizeCategory;
+    }
+
+    public Organizer(String brand, String material) {
+        this.brand = brand;
+        this.material = material;
+    }
+
+    public Organizer(int compartmentsCount, int capacityLiters) {
+        this.compartmentsCount = compartmentsCount;
+        this.capacityLiters = capacityLiters;
+    }
+
+    public Organizer(boolean isPortable, boolean isWaterproof) {
+        this.isPortable = isPortable;
+        this.isWaterproof = isWaterproof;
     }
 }
+

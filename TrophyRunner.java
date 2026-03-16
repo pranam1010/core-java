@@ -1,27 +1,42 @@
 class TrophyRunner {
-
     public static void main(String[] args) {
 
-        Trophy t1 = new Trophy("Gold Cup","Metal","Gold",30,2.5,5000,"Cricket","Winner","Cup","AwardCo","India",2023,true,"Champion","Wood","Glossy","ABC Traders","Sports","Box",1);
-        Trophy t2 = new Trophy("Silver Cup","Metal","Silver",28,2.2,4000,"Football","RunnerUp","Cup","AwardCo","India",2023,true,"RunnerUp","Wood","Glossy","XYZ Traders","Sports","Box",1);
-        Trophy t3 = new Trophy("Bronze Medal","Metal","Bronze",10,0.5,1000,"Athletics","Third","Round","MedalCorp","India",2023,true,"3rd Place","Metal","Matte","SportShop","Medal","Packet",1);
-        Trophy t4 = new Trophy("Star Trophy","Plastic","Gold",25,1.8,2500,"Dance","Winner","Star","AwardCo","India",2023,true,"Best Dancer","Wood","Glossy","ABC Traders","Cultural","Box",1);
-        Trophy t5 = new Trophy("Shield Award","Metal","Gold",22,1.7,2200,"Debate","Winner","Shield","AwardCo","India",2023,true,"Best Speaker","Wood","Matte","ABC Traders","Academic","Box",1);
-        Trophy t6 = new Trophy("Cup Trophy","Metal","Gold",27,2.0,3000,"Chess","Winner","Cup","AwardCo","India",2023,true,"Champion","Wood","Glossy","XYZ Traders","Sports","Box",1);
-        Trophy t7 = new Trophy("Star Award","Plastic","Silver",20,1.2,1800,"Music","Winner","Star","MusicAwards","India",2023,true,"Best Singer","Wood","Glossy","MusicShop","Cultural","Box",1);
-        Trophy t8 = new Trophy("Golden Shield","Metal","Gold",26,2.1,3200,"Quiz","Winner","Shield","AwardCo","India",2023,true,"Top Scorer","Wood","Glossy","QuizStore","Academic","Box",1);
-        Trophy t9 = new Trophy("Crystal Trophy","Glass","Clear",24,1.5,3500,"Corporate","Achievement","Crystal","CrystalCorp","USA",2023,true,"Best Employee","Glass","Polish","OfficeSuppliers","Corporate","Box",1);
-        Trophy t10 = new Trophy("Champion Cup","Metal","Gold",32,2.8,5500,"Basketball","Winner","Cup","AwardCo","India",2023,true,"Champion","Wood","Glossy","ABC Traders","Sports","Box",1);
+        System.out.println("\n");
 
-        t1.display();
-        t2.display();
-        t3.display();
-        t4.display();
-        t5.display();
-        t6.display();
-        t7.display();
-        t8.display();
-        t9.display();
-        t10.display();
+        Trophy t1 = new Trophy("World Cup");
+        System.out.println("1. The trophy is awarded for the " + t1.eventName + " tournament.");
+
+        Trophy t2 = new Trophy(true);
+        System.out.println("2. Is the championship trophy gold-plated? " + t2.isGoldPlated + ".");
+
+        Trophy t3 = new Trophy(2026);
+        System.out.println("3. The trophy was officially awarded in the year " + t3.winningYear + ".");
+
+        Trophy t4 = new Trophy(6.1);
+        System.out.println("4. The solid metal trophy weighs " + t4.weightKg + " kilograms.");
+
+        Trophy t5 = new Trophy(36.8f);
+        System.out.println("5. The trophy stands at an impressive height of " + t5.heightCm + " centimeters.");
+
+        Trophy t6 = new Trophy(42000000L);
+        System.out.println("6. The winning team received a staggering prize money of $" + t6.prizeMoney + ".");
+
+        Trophy t7 = new Trophy((short)11);
+        System.out.println("7. The trophy was lifted by a team consisting of " + t7.teamSize + " starting players.");
+
+        Trophy t8 = new Trophy((byte)1);
+        System.out.println("8. This specific trophy is given to the team finishing in rank position " + t8.rankPosition + ".");
+
+        Trophy t9 = new Trophy('A');
+        System.out.println("9. The material quality grade of this award is '" + t9.grade + "'.");
+
+        Trophy t10 = new Trophy("Champions League", "Real Madrid");
+        System.out.println("10. The " + t10.eventName + " trophy was proudly received by " + t10.recipient + ".");
+
+        Trophy t11 = new Trophy(2024, 250);
+        System.out.println("11. Awarded in " + t11.winningYear + ", the custom engraving cost $" + t11.engravingCost + ".");
+
+        Trophy t12 = new Trophy(true, true);
+        System.out.println("12. Gold plated: " + t12.isGoldPlated + ". Includes a wooden base: " + t12.hasBase + ".");
     }
 }

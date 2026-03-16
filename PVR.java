@@ -1,75 +1,66 @@
 class PVR {
-
-    String theatreName;
     String location;
-    String city;
-    String screenType;
-    int totalScreens;
-    int totalSeats;
+    boolean hasIMAX;
+    int screenCount;
     double ticketPrice;
-    boolean imaxAvailable;
-    boolean foodCourt;
-    String soundSystem;
-    String projectionType;
-    String ownerCompany;
-    int openingYear;
-    double rating;
-    String website;
-    String contactNumber;
-    boolean parkingAvailable;
-    String country;
-    String seatingType;
-    String supplier;
+    float rating;
+    long dailyVisitors;
+    short seatingCapacity;
+    byte premiumLounges;
+    char cinemaGrade;
+    String managerName;
+    int parkingCapacity;
+    boolean servesAlcohol;
 
-    PVR(String theatreName,String location,String city,String screenType,int totalScreens,
-        int totalSeats,double ticketPrice,boolean imaxAvailable,boolean foodCourt,
-        String soundSystem,String projectionType,String ownerCompany,int openingYear,
-        double rating,String website,String contactNumber,boolean parkingAvailable,
-        String country,String seatingType,String supplier){
-
-        this.theatreName = theatreName;
+    public PVR(String location) {
         this.location = location;
-        this.city = city;
-        this.screenType = screenType;
-        this.totalScreens = totalScreens;
-        this.totalSeats = totalSeats;
-        this.ticketPrice = ticketPrice;
-        this.imaxAvailable = imaxAvailable;
-        this.foodCourt = foodCourt;
-        this.soundSystem = soundSystem;
-        this.projectionType = projectionType;
-        this.ownerCompany = ownerCompany;
-        this.openingYear = openingYear;
-        this.rating = rating;
-        this.website = website;
-        this.contactNumber = contactNumber;
-        this.parkingAvailable = parkingAvailable;
-        this.country = country;
-        this.seatingType = seatingType;
-        this.supplier = supplier;
     }
 
-    void display(){
+    public PVR(boolean hasIMAX) {
+        this.hasIMAX = hasIMAX;
+    }
 
-        System.out.println(theatreName);
-        System.out.println(location);
-        System.out.println(city);
-        System.out.println(screenType);
-        System.out.println(totalScreens);
-        System.out.println(totalSeats);
-        System.out.println(ticketPrice);
-        System.out.println(imaxAvailable);
-        System.out.println(foodCourt);
-        System.out.println(soundSystem);
-        System.out.println(projectionType);
-        System.out.println(ownerCompany);
-        System.out.println(openingYear);
-        System.out.println(rating);
-        System.out.println(website);
-        System.out.println(contactNumber);
-        System.out.println(parkingAvailable);
-        System.out.println(country);
-        System.out.println(seatingType);
-        System.out.println(supplier);
+    public PVR(int screenCount) {
+        this.screenCount = screenCount;
+    }
+
+    public PVR(double ticketPrice) {
+        this.ticketPrice = ticketPrice;
+    }
+
+    public PVR(float rating) {
+        this.rating = rating;
+    }
+
+    public PVR(long dailyVisitors) {
+        this.dailyVisitors = dailyVisitors;
+    }
+
+    public PVR(short seatingCapacity) {
+        this.seatingCapacity = seatingCapacity;
+    }
+
+    public PVR(byte premiumLounges) {
+        this.premiumLounges = premiumLounges;
+    }
+
+    public PVR(char cinemaGrade) {
+        this.cinemaGrade = cinemaGrade;
+    }
+
+    public PVR(String location, String managerName) {
+        this.location = location;
+        this.managerName = managerName;
+    }
+
+    public PVR(int screenCount, int parkingCapacity) {
+        this.screenCount = screenCount;
+        this.parkingCapacity = parkingCapacity;
+    }
+
+    public PVR(boolean hasIMAX, boolean servesAlcohol) {
+        this.hasIMAX = hasIMAX;
+        this.servesAlcohol = servesAlcohol;
     }
 }
+

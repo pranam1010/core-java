@@ -1,76 +1,129 @@
 class Stand {
-
     String brand;
-    String type;
+    boolean isFoldable;
+    int weightCapacityKg;
+    char sizeCategory;
+    double priceUsd;
+    float heightCm;
+    short warrantyMonths;
+    byte adjustableLevels;
+    long serialNumber;
     String material;
     String color;
-    double height;
-    double width;
-    double weight;
-    double price;
-    boolean adjustable;
-    boolean foldable;
-    int capacity;
-    String usage;
-    String manufacturer;
-    String country;
-    String shape;
-    boolean portable;
-    String finish;
-    int warranty;
-    String supplier;
-    String design;
+    boolean hasAntiSlip;
 
-    Stand(String brand,String type,String material,String color,double height,
-          double width,double weight,double price,boolean adjustable,
-          boolean foldable,int capacity,String usage,String manufacturer,
-          String country,String shape,boolean portable,String finish,
-          int warranty,String supplier,String design){
-
+    public Stand(String brand) {
         this.brand = brand;
-        this.type = type;
+    }
+
+    public Stand(String brand, boolean isFoldable) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory, double priceUsd) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+        this.priceUsd = priceUsd;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory, double priceUsd, float heightCm) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+        this.priceUsd = priceUsd;
+        this.heightCm = heightCm;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory, double priceUsd, float heightCm, short warrantyMonths) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+        this.priceUsd = priceUsd;
+        this.heightCm = heightCm;
+        this.warrantyMonths = warrantyMonths;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory, double priceUsd, float heightCm, short warrantyMonths, byte adjustableLevels) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+        this.priceUsd = priceUsd;
+        this.heightCm = heightCm;
+        this.warrantyMonths = warrantyMonths;
+        this.adjustableLevels = adjustableLevels;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory, double priceUsd, float heightCm, short warrantyMonths, byte adjustableLevels, long serialNumber) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+        this.priceUsd = priceUsd;
+        this.heightCm = heightCm;
+        this.warrantyMonths = warrantyMonths;
+        this.adjustableLevels = adjustableLevels;
+        this.serialNumber = serialNumber;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory, double priceUsd, float heightCm, short warrantyMonths, byte adjustableLevels, long serialNumber, String material) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+        this.priceUsd = priceUsd;
+        this.heightCm = heightCm;
+        this.warrantyMonths = warrantyMonths;
+        this.adjustableLevels = adjustableLevels;
+        this.serialNumber = serialNumber;
+        this.material = material;
+    }
+
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory, double priceUsd, float heightCm, short warrantyMonths, byte adjustableLevels, long serialNumber, String material, String color) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+        this.priceUsd = priceUsd;
+        this.heightCm = heightCm;
+        this.warrantyMonths = warrantyMonths;
+        this.adjustableLevels = adjustableLevels;
+        this.serialNumber = serialNumber;
         this.material = material;
         this.color = color;
-        this.height = height;
-        this.width = width;
-        this.weight = weight;
-        this.price = price;
-        this.adjustable = adjustable;
-        this.foldable = foldable;
-        this.capacity = capacity;
-        this.usage = usage;
-        this.manufacturer = manufacturer;
-        this.country = country;
-        this.shape = shape;
-        this.portable = portable;
-        this.finish = finish;
-        this.warranty = warranty;
-        this.supplier = supplier;
-        this.design = design;
     }
 
-    void display(){
-		
-		System.out.println("------");
-        System.out.println(brand);
-        System.out.println(type);
-        System.out.println(material);
-        System.out.println(color);
-        System.out.println(height);
-        System.out.println(width);
-        System.out.println(weight);
-        System.out.println(price);
-        System.out.println(adjustable);
-        System.out.println(foldable);
-        System.out.println(capacity);
-        System.out.println(usage);
-        System.out.println(manufacturer);
-        System.out.println(country);
-        System.out.println(shape);
-        System.out.println(portable);
-        System.out.println(finish);
-        System.out.println(warranty);
-        System.out.println(supplier);
-        System.out.println(design);
+    public Stand(String brand, boolean isFoldable, int weightCapacityKg, char sizeCategory, double priceUsd, float heightCm, short warrantyMonths, byte adjustableLevels, long serialNumber, String material, String color, boolean hasAntiSlip) {
+        this.brand = brand;
+        this.isFoldable = isFoldable;
+        this.weightCapacityKg = weightCapacityKg;
+        this.sizeCategory = sizeCategory;
+        this.priceUsd = priceUsd;
+        this.heightCm = heightCm;
+        this.warrantyMonths = warrantyMonths;
+        this.adjustableLevels = adjustableLevels;
+        this.serialNumber = serialNumber;
+        this.material = material;
+        this.color = color;
+        this.hasAntiSlip = hasAntiSlip;
     }
 }
+

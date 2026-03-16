@@ -1,27 +1,42 @@
 class StandRunner {
-
     public static void main(String[] args) {
 
-        Stand s1 = new Stand("AmazonBasics","Laptop","Metal","Black",30,25,1.2,1500,true,true,5,"Office","Amazon","USA","Rectangle",true,"Matte",1,"ABC Traders","Modern");
-        Stand s2 = new Stand("Portronics","Mobile","Plastic","White",20,15,0.5,500,true,true,2,"Home","Portronics","India","Round",true,"Glossy",1,"XYZ Traders","Simple");
-        Stand s3 = new Stand("Ikea","Book","Wood","Brown",40,30,2.0,2000,false,false,10,"Library","Ikea","Sweden","Square",false,"Matte",2,"BookStore","Classic");
-        Stand s4 = new Stand("Boat","Headphone","Plastic","Black",15,10,0.4,400,false,true,1,"Desk","Boat","India","Round",true,"Glossy",1,"SoundStore","Modern");
-        Stand s5 = new Stand("Dell","Monitor","Metal","Black",35,28,2.5,2500,true,false,1,"Office","Dell","USA","Rectangle",false,"Matte",3,"TechWorld","Premium");
-        Stand s6 = new Stand("HP","Laptop","Metal","Silver",32,26,1.3,1600,true,true,5,"Office","HP","USA","Rectangle",true,"Matte",2,"ABC Traders","Modern");
-        Stand s7 = new Stand("Lenovo","Tablet","Plastic","Grey",18,12,0.6,600,true,true,2,"Home","Lenovo","China","Round",true,"Glossy",1,"XYZ Traders","Simple");
-        Stand s8 = new Stand("Asus","Laptop","Metal","Black",33,27,1.4,1700,true,true,5,"Office","Asus","Taiwan","Rectangle",true,"Matte",2,"TechWorld","Modern");
-        Stand s9 = new Stand("Samsung","Mobile","Plastic","Blue",19,13,0.5,550,true,true,2,"Home","Samsung","Korea","Round",true,"Glossy",1,"MobileHub","Simple");
-        Stand s10 = new Stand("Apple","Tablet","Aluminum","Silver",21,16,0.7,3000,true,false,2,"Office","Apple","USA","Rectangle",false,"Matte",2,"AppleStore","Premium");
+        System.out.println("\n");
 
-        s1.display();
-        s2.display();
-        s3.display();
-        s4.display();
-        s5.display();
-        s6.display();
-        s7.display();
-        s8.display();
-        s9.display();
-        s10.display();
+        Stand s1 = new Stand("Hercules");
+        System.out.println("1. The stand brand is " + s1.brand + ".");
+
+        Stand s2 = new Stand("On-Stage", true);
+        System.out.println("2. The stand brand is " + s2.brand + " and it is foldable: " + s2.isFoldable + ".");
+
+        Stand s3 = new Stand("AmazonBasics", false, 50);
+        System.out.println("3. The stand brand is " + s3.brand + ". Is it foldable? " + s3.isFoldable + ". It can hold up to " + s3.weightCapacityKg + " kilograms.");
+
+        Stand s4 = new Stand("Gator", true, 30, 'M');
+        System.out.println("4. The stand brand is " + s4.brand + ". It holds " + s4.weightCapacityKg + " kg and comes in size category " + s4.sizeCategory + ".");
+
+        Stand s5 = new Stand("Lamicall", true, 5, 'S', 29.99);
+        System.out.println("5. The stand brand is " + s5.brand + ", sized " + s5.sizeCategory + ". The stand cost is $" + s5.priceUsd + ".");
+
+        Stand s6 = new Stand("K&M", false, 100, 'L', 89.50, 150.5f);
+        System.out.println("6. The stand brand is " + s6.brand + ". It costs $" + s6.priceUsd + " and extends to a height of " + s6.heightCm + " cm.");
+
+        Stand s7 = new Stand("Roost", true, 10, 'S', 74.95, 20.0f, (short)24);
+        System.out.println("7. The stand brand is " + s7.brand + ". It has a height of " + s7.heightCm + " cm and a warranty of " + s7.warrantyMonths + " months.");
+
+        Stand s8 = new Stand("VIVO", false, 15, 'M', 35.00, 30.5f, (short)12, (byte)5);
+        System.out.println("8. The stand brand is " + s8.brand + " (Foldable? " + s8.isFoldable + "). The warranty is " + s8.warrantyMonths + " months, and it offers " + s8.adjustableLevels + " adjustable levels.");
+
+        Stand s9 = new Stand("UGREEN", true, 20, 'L', 45.99, 40.0f, (short)36, (byte)3, 9876543210L);
+        System.out.println("9. The stand brand is " + s9.brand + ". It has " + s9.adjustableLevels + " levels of adjustment! The unique serial number is " + s9.serialNumber + ".");
+
+        Stand s10 = new Stand("Twelve South", false, 8, 'M', 59.99, 15.0f, (short)12, (byte)1, 1029384756L, "Aluminum");
+        System.out.println("10. The stand brand is " + s10.brand + ". The material is " + s10.material + ". It costs $" + s10.priceUsd + " and its serial number is " + s10.serialNumber + ".");
+
+        Stand s11 = new Stand("Nomad", true, 5, 'S', 99.95, 10.0f, (short)24, (byte)2, 5566778899L, "Wood", "Walnut");
+        System.out.println("11. The stand brand is " + s11.brand + ". It is made of " + s11.material + " with a beautiful " + s11.color + " finish. It costs $" + s11.priceUsd + ".");
+
+        Stand s12 = new Stand("Bose", false, 2, 'S', 129.00, 12.5f, (short)12, (byte)0, 1122334455L, "Steel", "Black", true);
+        System.out.println("12. The stand brand is " + s12.brand + ". Its color is " + s12.color + " and it has an anti-slip base: " + s12.hasAntiSlip + ". It holds " + s12.weightCapacityKg + " kg and costs $" + s12.priceUsd + ".");
     }
 }

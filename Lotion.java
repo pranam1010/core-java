@@ -1,76 +1,65 @@
 class Lotion {
-
     String brand;
-    String type;
-    String fragrance;
-    String color;
+    boolean isScented;
+    int volumeMl;
     double price;
-    int volume;
-    String skinType;
-    boolean herbal;
-    boolean moisturizing;
-    String manufacturer;
-    String country;
-    String packagingType;
-    double weight;
-    String expiryDate;
-    String ingredients;
-    boolean sunscreen;
-    String usage;
-    String texture;
-    String supplier;
-    int quantity;
+    float spfRating;
+    long barcode;
+    short shelfLifeDays;
+    byte moistureLevel;
+    char skinType;
+    String mainIngredient;
+    int stockQuantity;
+    boolean isVegan;
 
-    Lotion(String brand,String type,String fragrance,String color,double price,
-           int volume,String skinType,boolean herbal,boolean moisturizing,
-           String manufacturer,String country,String packagingType,double weight,
-           String expiryDate,String ingredients,boolean sunscreen,
-           String usage,String texture,String supplier,int quantity){
-
+    public Lotion(String brand) {
         this.brand = brand;
-        this.type = type;
-        this.fragrance = fragrance;
-        this.color = color;
-        this.price = price;
-        this.volume = volume;
-        this.skinType = skinType;
-        this.herbal = herbal;
-        this.moisturizing = moisturizing;
-        this.manufacturer = manufacturer;
-        this.country = country;
-        this.packagingType = packagingType;
-        this.weight = weight;
-        this.expiryDate = expiryDate;
-        this.ingredients = ingredients;
-        this.sunscreen = sunscreen;
-        this.usage = usage;
-        this.texture = texture;
-        this.supplier = supplier;
-        this.quantity = quantity;
     }
 
-    void display(){
+    public Lotion(boolean isScented) {
+        this.isScented = isScented;
+    }
 
-		System.out.println("--------------");
-        System.out.println(brand);
-        System.out.println(type);
-        System.out.println(fragrance);
-        System.out.println(color);
-        System.out.println(price);
-        System.out.println(volume);
-        System.out.println(skinType);
-        System.out.println(herbal);
-        System.out.println(moisturizing);
-        System.out.println(manufacturer);
-        System.out.println(country);
-        System.out.println(packagingType);
-        System.out.println(weight);
-        System.out.println(expiryDate);
-        System.out.println(ingredients);
-        System.out.println(sunscreen);
-        System.out.println(usage);
-        System.out.println(texture);
-        System.out.println(supplier);
-        System.out.println(quantity);
+    public Lotion(int volumeMl) {
+        this.volumeMl = volumeMl;
+    }
+
+    public Lotion(double price) {
+        this.price = price;
+    }
+
+    public Lotion(float spfRating) {
+        this.spfRating = spfRating;
+    }
+
+    public Lotion(long barcode) {
+        this.barcode = barcode;
+    }
+
+    public Lotion(short shelfLifeDays) {
+        this.shelfLifeDays = shelfLifeDays;
+    }
+
+    public Lotion(byte moistureLevel) {
+        this.moistureLevel = moistureLevel;
+    }
+
+    public Lotion(char skinType) {
+        this.skinType = skinType;
+    }
+
+    public Lotion(String brand, String mainIngredient) {
+        this.brand = brand;
+        this.mainIngredient = mainIngredient;
+    }
+
+    public Lotion(int volumeMl, int stockQuantity) {
+        this.volumeMl = volumeMl;
+        this.stockQuantity = stockQuantity;
+    }
+
+    public Lotion(boolean isScented, boolean isVegan) {
+        this.isScented = isScented;
+        this.isVegan = isVegan;
     }
 }

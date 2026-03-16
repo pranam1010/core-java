@@ -1,76 +1,74 @@
 class Brain {
+    String primaryFunction;
+    boolean isHealthy;
+    int neuronCountBillions;
+    double weightKg;
+    float volumeCc;
+    long synapseCountTrillions;
+    short bloodFlowMlPerMin;
+    byte lobeCount;
+    char hemisphere;
+    String dominantSide;
+    boolean hasConcussion;
+    int iqScore;
+    double oxygenConsumptionPercent;
+    float surfaceAreaSqMeters;
+    long memoryCapacityTb;
+    short reactionTimeMs;
+    byte brainWavesHz;
+    char bloodType;
+    String scanType;
+    String condition;
 
-    String name;
-    String species;
-    double weight;
-    double volume;
-    String color;
-    int neurons;
-    int lobes;
-    String function;
-    boolean healthy;
-    String memoryType;
-    String learningAbility;
-    String intelligenceLevel;
-    String nervousSystem;
-    String protection;
-    String location;
-    double oxygenConsumption;
-    String bloodSupply;
-    boolean active;
-    String researchField;
-    String notes;
-
-    Brain(String name,String species,double weight,double volume,String color,
-          int neurons,int lobes,String function,boolean healthy,String memoryType,
-          String learningAbility,String intelligenceLevel,String nervousSystem,
-          String protection,String location,double oxygenConsumption,
-          String bloodSupply,boolean active,String researchField,String notes){
-
-        this.name = name;
-        this.species = species;
-        this.weight = weight;
-        this.volume = volume;
-        this.color = color;
-        this.neurons = neurons;
-        this.lobes = lobes;
-        this.function = function;
-        this.healthy = healthy;
-        this.memoryType = memoryType;
-        this.learningAbility = learningAbility;
-        this.intelligenceLevel = intelligenceLevel;
-        this.nervousSystem = nervousSystem;
-        this.protection = protection;
-        this.location = location;
-        this.oxygenConsumption = oxygenConsumption;
-        this.bloodSupply = bloodSupply;
-        this.active = active;
-        this.researchField = researchField;
-        this.notes = notes;
+    public Brain(String primaryFunction) {
+        this.primaryFunction = primaryFunction;
     }
 
-    void display(){
+    public Brain(boolean isHealthy) {
+        this.isHealthy = isHealthy;
+    }
 
-		System.out.println("-----------");
-        System.out.println(name);
-        System.out.println(species);
-        System.out.println(weight);
-        System.out.println(volume);
-        System.out.println(color);
-        System.out.println(neurons);
-        System.out.println(lobes);
-        System.out.println(function);
-        System.out.println(healthy);
-        System.out.println(memoryType);
-        System.out.println(learningAbility);
-        System.out.println(intelligenceLevel);
-        System.out.println(nervousSystem);
-        System.out.println(protection);
-        System.out.println(location);
-        System.out.println(oxygenConsumption);
-        System.out.println(bloodSupply);
-        System.out.println(active);
-        System.out.println(researchField);
-        System.out.println(notes);
+    public Brain(int neuronCountBillions) {
+        this.neuronCountBillions = neuronCountBillions;
+    }
+
+    public Brain(double weightKg) {
+        this.weightKg = weightKg;
+    }
+
+    public Brain(float volumeCc) {
+        this.volumeCc = volumeCc;
+    }
+
+    public Brain(long synapseCountTrillions) {
+        this.synapseCountTrillions = synapseCountTrillions;
+    }
+
+    public Brain(short bloodFlowMlPerMin) {
+        this.bloodFlowMlPerMin = bloodFlowMlPerMin;
+    }
+
+    public Brain(byte lobeCount) {
+        this.lobeCount = lobeCount;
+    }
+
+    public Brain(char hemisphere) {
+        this.hemisphere = hemisphere;
+    }
+
+    public Brain(String primaryFunction, String dominantSide) {
+        this.primaryFunction = primaryFunction;
+        this.dominantSide = dominantSide;
+    }
+
+    public Brain(int neuronCountBillions, int iqScore) {
+        this.neuronCountBillions = neuronCountBillions;
+        this.iqScore = iqScore;
+    }
+
+    public Brain(boolean isHealthy, boolean hasConcussion) {
+        this.isHealthy = isHealthy;
+        this.hasConcussion = hasConcussion;
     }
 }
+

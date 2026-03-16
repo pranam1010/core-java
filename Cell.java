@@ -1,76 +1,65 @@
 class Cell {
-
-    String name;
     String type;
-    String organism;
-    String shape;
-    double size;
-    String nucleusType;
-    String membraneType;
-    String cytoplasm;
+    boolean hasNucleus;
+    int lifespanDays;
+    double diameterMicrometers;
+    float divisionRateHours;
+    long moleculesCount;
+    short mitochondriaCount;
+    byte chromosomePairs;
+    char shapeCategory;
     String function;
-    boolean living;
-    String discoveryYear;
-    String discoveredBy;
-    int chromosomeCount;
-    String reproductionType;
-    String energySource;
-    String structure;
-    String location;
-    boolean microscopic;
-    String researchField;
-    String notes;
+    boolean isEukaryotic;
+    int energyAtpProduced;
 
-    Cell(String name,String type,String organism,String shape,double size,
-         String nucleusType,String membraneType,String cytoplasm,String function,
-         boolean living,String discoveryYear,String discoveredBy,int chromosomeCount,
-         String reproductionType,String energySource,String structure,
-         String location,boolean microscopic,String researchField,String notes){
-
-        this.name = name;
+    public Cell(String type) {
         this.type = type;
-        this.organism = organism;
-        this.shape = shape;
-        this.size = size;
-        this.nucleusType = nucleusType;
-        this.membraneType = membraneType;
-        this.cytoplasm = cytoplasm;
-        this.function = function;
-        this.living = living;
-        this.discoveryYear = discoveryYear;
-        this.discoveredBy = discoveredBy;
-        this.chromosomeCount = chromosomeCount;
-        this.reproductionType = reproductionType;
-        this.energySource = energySource;
-        this.structure = structure;
-        this.location = location;
-        this.microscopic = microscopic;
-        this.researchField = researchField;
-        this.notes = notes;
     }
 
-    void display(){
+    public Cell(boolean hasNucleus) {
+        this.hasNucleus = hasNucleus;
+    }
 
-		System.out.println("--------");
-        System.out.println(name);
-        System.out.println(type);
-        System.out.println(organism);
-        System.out.println(shape);
-        System.out.println(size);
-        System.out.println(nucleusType);
-        System.out.println(membraneType);
-        System.out.println(cytoplasm);
-        System.out.println(function);
-        System.out.println(living);
-        System.out.println(discoveryYear);
-        System.out.println(discoveredBy);
-        System.out.println(chromosomeCount);
-        System.out.println(reproductionType);
-        System.out.println(energySource);
-        System.out.println(structure);
-        System.out.println(location);
-        System.out.println(microscopic);
-        System.out.println(researchField);
-        System.out.println(notes);
+    public Cell(int lifespanDays) {
+        this.lifespanDays = lifespanDays;
+    }
+
+    public Cell(double diameterMicrometers) {
+        this.diameterMicrometers = diameterMicrometers;
+    }
+
+    public Cell(float divisionRateHours) {
+        this.divisionRateHours = divisionRateHours;
+    }
+
+    public Cell(long moleculesCount) {
+        this.moleculesCount = moleculesCount;
+    }
+
+    public Cell(short mitochondriaCount) {
+        this.mitochondriaCount = mitochondriaCount;
+    }
+
+    public Cell(byte chromosomePairs) {
+        this.chromosomePairs = chromosomePairs;
+    }
+
+    public Cell(char shapeCategory) {
+        this.shapeCategory = shapeCategory;
+    }
+
+    public Cell(String type, String function) {
+        this.type = type;
+        this.function = function;
+    }
+
+    public Cell(boolean hasNucleus, boolean isEukaryotic) {
+        this.hasNucleus = hasNucleus;
+        this.isEukaryotic = isEukaryotic;
+    }
+
+    public Cell(int lifespanDays, int energyAtpProduced) {
+        this.lifespanDays = lifespanDays;
+        this.energyAtpProduced = energyAtpProduced;
     }
 }

@@ -1,75 +1,74 @@
 class Shampoo {
-
     String brand;
-    String type;
-    String color;
-    String fragrance;
+    boolean isSulfateFree;
+    int volumeMl;
     double price;
-    int volume;
-    String hairType;
-    boolean herbal;
-    boolean sulfateFree;
-    String manufacturer;
-    String country;
-    String packagingType;
-    double weight;
-    String expiryDate;
-    String ingredients;
-    boolean antiDandruff;
-    String usage;
-    String texture;
-    String supplier;
-    int quantity;
+    float phLevel;
+    long barcode;
+    short shelfLifeMonths;
+    byte rating;
+    char hairType;
+    String scent;
+    int bottlesSold;
+    boolean isVegan;
+    String targetAudience;
+    double weightGrams;
+    float concentration;
+    long batchNumber;
+    short restockDays;
+    byte foamLevel;
+    char sizeCategory;
+    boolean isAntiDandruff;
 
-    Shampoo(String brand,String type,String color,String fragrance,double price,
-            int volume,String hairType,boolean herbal,boolean sulfateFree,
-            String manufacturer,String country,String packagingType,double weight,
-            String expiryDate,String ingredients,boolean antiDandruff,
-            String usage,String texture,String supplier,int quantity){
-
+    public Shampoo(String brand) {
         this.brand = brand;
-        this.type = type;
-        this.color = color;
-        this.fragrance = fragrance;
-        this.price = price;
-        this.volume = volume;
-        this.hairType = hairType;
-        this.herbal = herbal;
-        this.sulfateFree = sulfateFree;
-        this.manufacturer = manufacturer;
-        this.country = country;
-        this.packagingType = packagingType;
-        this.weight = weight;
-        this.expiryDate = expiryDate;
-        this.ingredients = ingredients;
-        this.antiDandruff = antiDandruff;
-        this.usage = usage;
-        this.texture = texture;
-        this.supplier = supplier;
-        this.quantity = quantity;
     }
 
-    void display(){
+    public Shampoo(boolean isSulfateFree) {
+        this.isSulfateFree = isSulfateFree;
+    }
 
-        System.out.println(brand);
-        System.out.println(type);
-        System.out.println(color);
-        System.out.println(fragrance);
-        System.out.println(price);
-        System.out.println(volume);
-        System.out.println(hairType);
-        System.out.println(herbal);
-        System.out.println(sulfateFree);
-        System.out.println(manufacturer);
-        System.out.println(country);
-        System.out.println(packagingType);
-        System.out.println(weight);
-        System.out.println(expiryDate);
-        System.out.println(ingredients);
-        System.out.println(antiDandruff);
-        System.out.println(usage);
-        System.out.println(texture);
-        System.out.println(supplier);
-        System.out.println(quantity);
+    public Shampoo(int volumeMl) {
+        this.volumeMl = volumeMl;
+    }
+
+    public Shampoo(double price) {
+        this.price = price;
+    }
+
+    public Shampoo(float phLevel) {
+        this.phLevel = phLevel;
+    }
+
+    public Shampoo(long barcode) {
+        this.barcode = barcode;
+    }
+
+    public Shampoo(short shelfLifeMonths) {
+        this.shelfLifeMonths = shelfLifeMonths;
+    }
+
+    public Shampoo(byte rating) {
+        this.rating = rating;
+    }
+
+    public Shampoo(char hairType) {
+        this.hairType = hairType;
+    }
+
+    public Shampoo(String brand, String scent) {
+        this.brand = brand;
+        this.scent = scent;
+    }
+
+    public Shampoo(int volumeMl, int bottlesSold) {
+        this.volumeMl = volumeMl;
+        this.bottlesSold = bottlesSold;
+    }
+
+    public Shampoo(boolean isSulfateFree, boolean isVegan) {
+        this.isSulfateFree = isSulfateFree;
+        this.isVegan = isVegan;
     }
 }
+

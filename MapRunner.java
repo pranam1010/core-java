@@ -1,27 +1,42 @@
 class MapRunner {
-
     public static void main(String[] args) {
 
-        Map m1 = new Map("World Map","Political","World","Global","English","National Geographic","Multi",100,70,500,2023,"1:100000","Paper",true,true,1,"Education","Wall","MapStore","Classic");
-        Map m2 = new Map("India Map","Political","Asia","India","English","Survey India","Multi",90,60,400,2022,"1:50000","Paper",true,true,1,"Education","Wall","MapStore","Standard");
-        Map m3 = new Map("Asia Map","Political","Asia","Multiple","English","GeoPub","Multi",95,65,450,2021,"1:75000","Paper",true,true,1,"Education","Wall","MapStore","Classic");
-        Map m4 = new Map("Europe Map","Political","Europe","Multiple","English","GeoPub","Multi",90,60,420,2020,"1:80000","Paper",true,true,1,"Education","Wall","MapStore","Standard");
-        Map m5 = new Map("USA Map","Political","North America","USA","English","NatGeo","Multi",85,55,380,2023,"1:60000","Paper",true,true,1,"Education","Wall","MapStore","Classic");
-        Map m6 = new Map("Africa Map","Political","Africa","Multiple","English","GeoPub","Multi",88,58,390,2022,"1:90000","Paper",true,true,1,"Education","Wall","MapStore","Standard");
-        Map m7 = new Map("Australia Map","Political","Australia","Australia","English","GeoPub","Multi",80,50,360,2021,"1:85000","Paper",true,true,1,"Education","Wall","MapStore","Classic");
-        Map m8 = new Map("City Map","Tourist","Urban","India","English","CityMaps","Multi",70,45,250,2023,"1:10000","Paper",false,true,1,"Travel","Pocket","TravelShop","Modern");
-        Map m9 = new Map("Road Map","Navigation","Country","India","English","RoadAtlas","Multi",75,50,300,2022,"1:20000","Paper",false,true,1,"Travel","Folded","TravelShop","Standard");
-        Map m10 = new Map("World Atlas","Atlas","World","Global","English","NatGeo","Multi",110,80,800,2023,"1:120000","Paper",true,false,200,"Education","Book","BookStore","Premium");
+        System.out.println("\n");
 
-        m1.display();
-        m2.display();
-        m3.display();
-        m4.display();
-        m5.display();
-        m6.display();
-        m7.display();
-        m8.display();
-        m9.display();
-        m10.display();
+        Map m1 = new Map("Global Topography Map");
+        System.out.println("1. The map title is " + m1.title + ".");
+
+        Map m2 = new Map(true);
+        System.out.println("2. Is this map available in a digital format? " + m2.isDigital + ".");
+
+        Map m3 = new Map(50000);
+        System.out.println("3. The map scale ratio is 1:" + m3.scaleRatio + ".");
+
+        Map m4 = new Map(15.99);
+        System.out.println("4. The cost of this map is $" + m4.price + ".");
+
+        Map m5 = new Map(12500.5f);
+        System.out.println("5. The map covers a total area of " + m5.areaCoveredSqKm + " square kilometers.");
+
+        Map m6 = new Map(8500000000L);
+        System.out.println("6. The digital map has reached " + m6.downloadCount + " downloads globally.");
+
+        Map m7 = new Map((short)2024);
+        System.out.println("7. This edition of the map was published in the year " + m7.publishedYear + ".");
+
+        Map m8 = new Map((byte)7);
+        System.out.println("8. The map corresponds to geographic region code " + m8.regionCode + ".");
+
+        Map m9 = new Map('R');
+        System.out.println("9. The map type classification code is '" + m9.mapType + "'.");
+
+        Map m10 = new Map("City Streets", "National Geographic");
+        System.out.println("10. The map title is " + m10.title + " and it is published by " + m10.publisher + ".");
+
+        Map m11 = new Map(false, true);
+        System.out.println("11. Is this map digital? " + m11.isDigital + ". Does it include a compass rose? " + m11.hasCompass + ".");
+
+        Map m12 = new Map(100000, 30);
+        System.out.println("12. The map scale ratio is 1:" + m12.scaleRatio + " and it receives updates every " + m12.updateFrequencyDays + " days.");
     }
 }

@@ -1,27 +1,42 @@
 class ConditionerRunner {
-
     public static void main(String[] args) {
 
-        Conditioner c1 = new Conditioner("Dove","Smooth","White","Floral",350,180,"DryHair",false,true,"Unilever","UK","Bottle",0.5,"2026","Keratin",false,"HairCare","Cream","StoreA",1);
-        Conditioner c2 = new Conditioner("Pantene","Repair","White","Fresh",380,200,"Damaged",false,true,"P&G","USA","Bottle",0.55,"2026","ProVitamin",false,"HairCare","Cream","StoreB",1);
-        Conditioner c3 = new Conditioner("Tresemme","Keratin","White","Luxury",420,220,"AllHair",false,true,"Unilever","USA","Bottle",0.6,"2026","Keratin",false,"HairCare","Cream","StoreC",1);
-        Conditioner c4 = new Conditioner("Sunsilk","Black","Black","Sweet",250,180,"Normal",false,false,"Unilever","India","Bottle",0.5,"2026","Amla",false,"HairCare","Cream","StoreD",1);
-        Conditioner c5 = new Conditioner("Loreal","TotalRepair","White","Perfume",400,200,"Damaged",false,true,"Loreal","France","Bottle",0.55,"2026","Protein",false,"HairCare","Cream","StoreE",1);
-        Conditioner c6 = new Conditioner("Wow","Onion","Brown","Natural",480,250,"HairFall",true,true,"WowSkin","India","Bottle",0.65,"2026","OnionOil",true,"HairCare","Cream","StoreF",1);
-        Conditioner c7 = new Conditioner("MamaEarth","Herbal","Green","Natural",450,250,"AllHair",true,true,"MamaEarth","India","Bottle",0.65,"2026","AloeVera",true,"HairCare","Cream","StoreG",1);
-        Conditioner c8 = new Conditioner("Garnier","Fructis","Green","Fruity",360,200,"Normal",false,true,"Garnier","France","Bottle",0.55,"2026","FruitExtract",false,"HairCare","Cream","StoreH",1);
-        Conditioner c9 = new Conditioner("ClinicPlus","Strong","White","Mild",220,175,"Normal",false,false,"HUL","India","Bottle",0.45,"2026","MilkProtein",false,"HairCare","Cream","StoreI",1);
-        Conditioner c10 = new Conditioner("Head&Shoulders","AntiDandruff","White","Lemon",370,180,"AllHair",false,false,"P&G","USA","Bottle",0.5,"2026","Zinc",true,"HairCare","Cream","StoreJ",1);
+        System.out.println("\n");
 
-        c1.display();
-        c2.display();
-        c3.display();
-        c4.display();
-        c5.display();
-        c6.display();
-        c7.display();
-        c8.display();
-        c9.display();
-        c10.display();
+        Conditioner c1 = new Conditioner("Pantene");
+        System.out.println("1. The conditioner brand is " + c1.brand + ".");
+
+        Conditioner c2 = new Conditioner(true);
+        System.out.println("2. Is this a leave-in conditioner? " + c2.isLeaveIn + ".");
+
+        Conditioner c3 = new Conditioner(350);
+        System.out.println("3. The bottle holds exactly " + c3.volumeMl + " ml of conditioner.");
+
+        Conditioner c4 = new Conditioner(14.50);
+        System.out.println("4. The cost of this deep conditioner is $" + c4.price + ".");
+
+        Conditioner c5 = new Conditioner(8.5f);
+        System.out.println("5. This product provides a deep hydration level of " + c5.hydrationLevel + " out of 10.");
+
+        Conditioner c6 = new Conditioner(4455667788L);
+        System.out.println("6. The internal factory product code is " + c6.productCode + ".");
+
+        Conditioner c7 = new Conditioner((short)730);
+        System.out.println("7. After opening, the conditioner expires in " + c7.expirationDays + " days.");
+
+        Conditioner c8 = new Conditioner((byte)7);
+        System.out.println("8. The fluid viscosity thickness is rated at level " + c8.viscosity + ".");
+
+        Conditioner c9 = new Conditioner('U');
+        System.out.println("9. The target demographic gender for this scent is '" + c9.targetGender + "' (Unisex).");
+
+        Conditioner c10 = new Conditioner("Garnier", "Argan Oil");
+        System.out.println("10. The " + c10.brand + " conditioner features " + c10.keyIngredient + " as its key ingredient.");
+
+        Conditioner c11 = new Conditioner(500, 12500);
+        System.out.println("11. We have " + c11.unitsInStock + " units of the " + c11.volumeMl + "ml size currently in stock.");
+
+        Conditioner c12 = new Conditioner(false, true);
+        System.out.println("12. Leave-in: " + c12.isLeaveIn + ". Is it safe for color-treated hair? " + c12.isColorSafe + ".");
     }
 }

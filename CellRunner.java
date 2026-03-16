@@ -1,27 +1,42 @@
 class CellRunner {
-
     public static void main(String[] args) {
 
-        Cell c1 = new Cell("HumanCell","Eukaryotic","Human","Round",10,"True","Lipid","Present","BodyFunction",true,"1665","RobertHooke",46,"Mitosis","Glucose","Complex","Body",true,"Biology","Normal");
-        Cell c2 = new Cell("PlantCell","Eukaryotic","Plant","Rectangular",20,"True","CellWall","Present","Photosynthesis",true,"1665","RobertHooke",24,"Mitosis","Sunlight","Complex","Leaf",true,"Botany","GreenCell");
-        Cell c3 = new Cell("Bacteria","Prokaryotic","Bacteria","Rod",2,"None","Peptidoglycan","Present","Metabolism",true,"1676","Leeuwenhoek",1,"BinaryFission","Glucose","Simple","Environment",true,"Microbiology","Active");
-        Cell c4 = new Cell("Neuron","Eukaryotic","Human","Star",15,"True","Lipid","Present","SignalTransfer",true,"1837","Schwann",46,"Mitosis","Glucose","Complex","Brain",true,"Neuroscience","Important");
-        Cell c5 = new Cell("MuscleCell","Eukaryotic","Human","Long",50,"True","Lipid","Present","Movement",true,"1837","Schwann",46,"Mitosis","Glucose","Complex","Muscle",true,"Biology","Strong");
-        Cell c6 = new Cell("BloodCell","Eukaryotic","Human","Round",7,"None","Lipid","Present","OxygenTransport",true,"1658","Swammerdam",46,"Mitosis","Glucose","Simple","Blood",true,"Medicine","RBC");
-        Cell c7 = new Cell("SkinCell","Eukaryotic","Human","Flat",30,"True","Lipid","Present","Protection",true,"1837","Schwann",46,"Mitosis","Glucose","Complex","Skin",true,"Dermatology","OuterLayer");
-        Cell c8 = new Cell("StemCell","Eukaryotic","Human","Round",12,"True","Lipid","Present","Regeneration",true,"1960","Scientists",46,"Mitosis","Glucose","Complex","BoneMarrow",true,"Research","Important");
-        Cell c9 = new Cell("AlgaeCell","Eukaryotic","Algae","Oval",15,"True","CellWall","Present","Photosynthesis",true,"1800","Scientists",12,"Mitosis","Sunlight","Complex","Water",true,"MarineBiology","Green");
-        Cell c10 = new Cell("FungiCell","Eukaryotic","Fungi","Round",8,"True","Chitin","Present","Decomposition",true,"1700","Scientists",8,"Mitosis","Organic","Complex","Soil",true,"Mycology","Important");
+        System.out.println("\n");
 
-        c1.display();
-        c2.display();
-        c3.display();
-        c4.display();
-        c5.display();
-        c6.display();
-        c7.display();
-        c8.display();
-        c9.display();
-        c10.display();
+        Cell c1 = new Cell("Red Blood Cell");
+        System.out.println("1. The specific classification of this cell is " + c1.type + ".");
+
+        Cell c2 = new Cell(false);
+        System.out.println("2. Does this mature cell contain a nucleus? " + c2.hasNucleus + ".");
+
+        Cell c3 = new Cell(120);
+        System.out.println("3. The average biological lifespan of this cell is " + c3.lifespanDays + " days.");
+
+        Cell c4 = new Cell(7.5);
+        System.out.println("4. The measured physical diameter is " + c4.diameterMicrometers + " micrometers.");
+
+        Cell c5 = new Cell(24.0f);
+        System.out.println("5. The cell undergoes mitosis division roughly every " + c5.divisionRateHours + " hours.");
+
+        Cell c6 = new Cell(250000000L);
+        System.out.println("6. A single cell can contain " + c6.moleculesCount + " complex molecules.");
+
+        Cell c7 = new Cell((short)2000);
+        System.out.println("7. This highly active cell contains " + c7.mitochondriaCount + " energy-producing mitochondria.");
+
+        Cell c8 = new Cell((byte)23);
+        System.out.println("8. The nucleus contains exactly " + c8.chromosomePairs + " pairs of chromosomes.");
+
+        Cell c9 = new Cell('D');
+        System.out.println("9. The physical morphology falls into shape category '" + c9.shapeCategory + "'.");
+
+        Cell c10 = new Cell("Neuron", "Signal Transmission");
+        System.out.println("10. The " + c10.type + " is primarily responsible for " + c10.function + ".");
+
+        Cell c11 = new Cell(true, true);
+        System.out.println("11. Has nucleus: " + c11.hasNucleus + ". Is it classified as a eukaryotic cell? " + c11.isEukaryotic + ".");
+
+        Cell c12 = new Cell(30, 1000000);
+        System.out.println("12. With a lifespan of " + c12.lifespanDays + " days, it generates " + c12.energyAtpProduced + " ATP units of energy per cycle.");
     }
 }

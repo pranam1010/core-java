@@ -1,75 +1,65 @@
 class Map {
-
-    String name;
-    String type;
-    String region;
-    String country;
-    String language;
-    String publisher;
-    String color;
-    double width;
-    double height;
+    String title;
+    boolean isDigital;
+    int scaleRatio;
     double price;
-    int year;
-    String scale;
-    String material;
-    boolean laminated;
-    boolean folded;
-    int pages;
-    String usage;
-    String format;
-    String supplier;
-    String design;
+    float areaCoveredSqKm;
+    long downloadCount;
+    short publishedYear;
+    byte regionCode;
+    char mapType;
+    String publisher;
+    boolean hasCompass;
+    int updateFrequencyDays;
 
-    Map(String name,String type,String region,String country,String language,
-        String publisher,String color,double width,double height,double price,
-        int year,String scale,String material,boolean laminated,boolean folded,
-        int pages,String usage,String format,String supplier,String design){
-
-        this.name = name;
-        this.type = type;
-        this.region = region;
-        this.country = country;
-        this.language = language;
-        this.publisher = publisher;
-        this.color = color;
-        this.width = width;
-        this.height = height;
-        this.price = price;
-        this.year = year;
-        this.scale = scale;
-        this.material = material;
-        this.laminated = laminated;
-        this.folded = folded;
-        this.pages = pages;
-        this.usage = usage;
-        this.format = format;
-        this.supplier = supplier;
-        this.design = design;
+    public Map(String title) {
+        this.title = title;
     }
 
-    void display(){
- 
-        System.out.println("---------------");
-        System.out.println(name);
-        System.out.println(type);
-        System.out.println(region);
-        System.out.println(country);
-        System.out.println(language);
-        System.out.println(publisher);
-        System.out.println(color);
-        System.out.println(width);
-        System.out.println(height);
-        System.out.println(price);
-        System.out.println(year);
-        System.out.println(scale);
-        System.out.println(material);
-        System.out.println(laminated);
-        System.out.println(folded);
-        System.out.println(pages);
-        System.out.println(usage);
-        System.out.println(format);
-        System.out.println(supplier);
-        System.out.println(design);
+    public Map(boolean isDigital) {
+        this.isDigital = isDigital;
+    }
+
+    public Map(int scaleRatio) {
+        this.scaleRatio = scaleRatio;
+    }
+
+    public Map(double price) {
+        this.price = price;
+    }
+
+    public Map(float areaCoveredSqKm) {
+        this.areaCoveredSqKm = areaCoveredSqKm;
+    }
+
+    public Map(long downloadCount) {
+        this.downloadCount = downloadCount;
+    }
+
+    public Map(short publishedYear) {
+        this.publishedYear = publishedYear;
+    }
+
+    public Map(byte regionCode) {
+        this.regionCode = regionCode;
+    }
+
+    public Map(char mapType) {
+        this.mapType = mapType;
+    }
+
+    public Map(String title, String publisher) {
+        this.title = title;
+        this.publisher = publisher;
+    }
+
+    public Map(boolean isDigital, boolean hasCompass) {
+        this.isDigital = isDigital;
+        this.hasCompass = hasCompass;
+    }
+
+    public Map(int scaleRatio, int updateFrequencyDays) {
+        this.scaleRatio = scaleRatio;
+        this.updateFrequencyDays = updateFrequencyDays;
     }
 }

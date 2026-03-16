@@ -1,75 +1,74 @@
 class Conditioner {
-
     String brand;
-    String type;
-    String color;
-    String fragrance;
+    boolean isLeaveIn;
+    int volumeMl;
     double price;
-    int volume;
-    String hairType;
-    boolean herbal;
-    boolean sulfateFree;
-    String manufacturer;
-    String country;
-    String packagingType;
-    double weight;
-    String expiryDate;
-    String ingredients;
-    boolean antiDandruff;
-    String usage;
-    String texture;
-    String supplier;
-    int quantity;
+    float hydrationLevel;
+    long productCode;
+    short expirationDays;
+    byte viscosity;
+    char targetGender;
+    String keyIngredient;
+    int unitsInStock;
+    boolean isColorSafe;
+    String scent;
+    double weightGrams;
+    float phBalance;
+    long barcode;
+    short daysToManufacture;
+    byte packagingType;
+    char bottleSize;
+    boolean isOrganic;
 
-    Conditioner(String brand,String type,String color,String fragrance,double price,
-                int volume,String hairType,boolean herbal,boolean sulfateFree,
-                String manufacturer,String country,String packagingType,double weight,
-                String expiryDate,String ingredients,boolean antiDandruff,
-                String usage,String texture,String supplier,int quantity){
-
+    public Conditioner(String brand) {
         this.brand = brand;
-        this.type = type;
-        this.color = color;
-        this.fragrance = fragrance;
-        this.price = price;
-        this.volume = volume;
-        this.hairType = hairType;
-        this.herbal = herbal;
-        this.sulfateFree = sulfateFree;
-        this.manufacturer = manufacturer;
-        this.country = country;
-        this.packagingType = packagingType;
-        this.weight = weight;
-        this.expiryDate = expiryDate;
-        this.ingredients = ingredients;
-        this.antiDandruff = antiDandruff;
-        this.usage = usage;
-        this.texture = texture;
-        this.supplier = supplier;
-        this.quantity = quantity;
     }
 
-    void display(){
+    public Conditioner(boolean isLeaveIn) {
+        this.isLeaveIn = isLeaveIn;
+    }
 
-        System.out.println(brand);
-        System.out.println(type);
-        System.out.println(color);
-        System.out.println(fragrance);
-        System.out.println(price);
-        System.out.println(volume);
-        System.out.println(hairType);
-        System.out.println(herbal);
-        System.out.println(sulfateFree);
-        System.out.println(manufacturer);
-        System.out.println(country);
-        System.out.println(packagingType);
-        System.out.println(weight);
-        System.out.println(expiryDate);
-        System.out.println(ingredients);
-        System.out.println(antiDandruff);
-        System.out.println(usage);
-        System.out.println(texture);
-        System.out.println(supplier);
-        System.out.println(quantity);
+    public Conditioner(int volumeMl) {
+        this.volumeMl = volumeMl;
+    }
+
+    public Conditioner(double price) {
+        this.price = price;
+    }
+
+    public Conditioner(float hydrationLevel) {
+        this.hydrationLevel = hydrationLevel;
+    }
+
+    public Conditioner(long productCode) {
+        this.productCode = productCode;
+    }
+
+    public Conditioner(short expirationDays) {
+        this.expirationDays = expirationDays;
+    }
+
+    public Conditioner(byte viscosity) {
+        this.viscosity = viscosity;
+    }
+
+    public Conditioner(char targetGender) {
+        this.targetGender = targetGender;
+    }
+
+    public Conditioner(String brand, String keyIngredient) {
+        this.brand = brand;
+        this.keyIngredient = keyIngredient;
+    }
+
+    public Conditioner(int volumeMl, int unitsInStock) {
+        this.volumeMl = volumeMl;
+        this.unitsInStock = unitsInStock;
+    }
+
+    public Conditioner(boolean isLeaveIn, boolean isColorSafe) {
+        this.isLeaveIn = isLeaveIn;
+        this.isColorSafe = isColorSafe;
     }
 }
+
