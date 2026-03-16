@@ -2,28 +2,33 @@ class AirConditioner {
 
     String brand;
     String model;
-    double price;
+    String color;
+    int price;
+    double capacity;
     String type;
+    int energyRating;
+    boolean inverterTechnology;
+    int coolingPower;
+    boolean remoteControl;
     double weight;
-    String[] colors;
-    int warranty;
-    boolean working;
+    int powerConsumption;
 
+    AirConditioner(String brand,String model,String color,int price,double capacity,
+                   String type,int energyRating,boolean inverterTechnology,
+                   int coolingPower,boolean remoteControl,double weight,
+                   int powerConsumption){
 
-    void display() {
-        System.out.println("Brand: "+brand);
-        System.out.println("Model: "+model);
-        System.out.println("Price: "+price);
-        System.out.println("Type: "+type);
-        System.out.println("Weight: "+weight);
-
-        System.out.println("Colors:");
-        for(String color : colors){
-            System.out.println(color);
-        }
-
-        System.out.println("Warranty: "+warranty);
-        System.out.println("Working: "+working);
-        System.out.println();
+        this.brand = brand;
+        this.model = model;
+        this.color = color;
+        this.price = price;
+        this.capacity = capacity;
+        this.type = type;
+        this.energyRating = energyRating;
+        this.inverterTechnology = inverterTechnology;
+        this.coolingPower = coolingPower;
+        this.remoteControl = remoteControl;
+        this.weight = weight;
+        this.powerConsumption = powerConsumption;
     }
 }
